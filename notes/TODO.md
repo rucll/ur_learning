@@ -1,13 +1,26 @@
 # To-do list
 
-## Folder organization
+## Folder organization for `main` branch
 
+- .py file for dependency locations $\to$ `utility` folder
 - Move GUI into top folder
+  - Ideal structure: `si2dla_gui.py`, `si2dla.py`, `dataset_generator`, and at least one dataset in top-level
+  - `si2dla.py` should be a renamed copy of `si2dla_new.py`
+  - Dependencies for `si2dla_gui.py`:
+    - rename `dom_inf_si2dla_gui` to `gui_helper`
+    - within `gui_helper`:
+      - `domain_inference.py` $\to$ `domain_inference/domain_inference.py` (new folder) ...
+      - `k_tssi.py` $\to$ `domain_inference/k_tssi.py`
+    - `gui_files/` folder
+
 - `README` should be updated with a 'Get Started' section that includes:
   - Clear instructions on how to get started
   - Limitations of learner
 
 ## Documentation
+
+### Readme for every folder
+- Explanation of each file
 
 ### Installation instructions
 - Installing `pip`
@@ -25,7 +38,8 @@
 - potentially offer 2 output methods, one brings up a textbox that you can see immediately and one produces a download like we currently have (Ezra disagrees with this, but it was requested)
 
 ### si2dla_gui
-- This should be moved into the top folder
+- Delete commented code in main branch version
+- Domain inference should be toggle-able
 - Initial state, state outputs, (final states?,) needs to be marked
 - Should be able to save results
 
