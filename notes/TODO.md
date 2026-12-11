@@ -18,6 +18,8 @@
 
 ## Documentation
 
+### Update documenation to reflect new file structure
+
 ### Readme for every folder
 - Explanation of each file
 
