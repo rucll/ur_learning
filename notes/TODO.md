@@ -11,7 +11,6 @@
     - within `gui_helper`:
       - `domain_inference.py` $\to$ `domain_inference/domain_inference.py` (new folder) ...
       - `k_tssi.py` $\to$ `domain_inference/k_tssi.py`
-    - `gui_files/` folder
 
 - `README` should be updated with a 'Get Started' section that includes:
   - Clear instructions on how to get started
