@@ -24,10 +24,12 @@
 - Explanation of each file
 
 ### Installation instructions
-- Installing `pip`
-- Installing `graphviz`
-- Installing `graphviz` Python library
-  - Using `pip`
+- This could be as simple as running `pip install -r requirements.txt`
+- If this doesn't work:
+  - Installing `pip`
+  - Installing `graphviz`
+  - Installing `graphviz` Python library
+
 
 ## Features to add
 
