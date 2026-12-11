@@ -1,6 +1,6 @@
 # To-do list
 
-## <text style="color:blue">!!!</text> Folder organization for `main` branch
+## Folder organization for `main` branch **$\leftarrow$ PRIORITY**
 
 - .py file for dependency locations $\to$ `utility` folder
 - Move GUI into top folder
@@ -26,7 +26,7 @@
 ### Installation instructions
 - This could be as simple as running `pip install -r requirements.txt`
 - If this doesn't work:
-  - Installing `pip`
+  - Installing `pip`  
   - Installing `graphviz`
   - Installing `graphviz` Python library
 
@@ -43,7 +43,7 @@
 ### si2dla_gui
 - Delete commented code in main branch version
 - Domain inference should be toggle-able
-- Initial state, state outputs, (final states?,) needs to be marked
+- Initial state, state outputs, (final states?,) needs to be marked **$\leftarrow$ PRIORITY**
 - Should be able to save results
 
 
@@ -56,8 +56,9 @@
 - si2dla_gui crashes (or has crashed at least once) when run on data output by dataset generator
 
 ### si2dla_gui
-- Doesn't clear old machines when loading new dataset
-- Breaks on `Yagba_Nasalharmony.csv` -- throws error. This is probably because the data is formatted incorrectly. This should be replaced with a dialog box that says "Data could not be parsed, check data format."
+- Doesn't clear old machines when loading new dataset 
+  - Replace this with behavior where each run opens a new window **$\leftarrow$ PRIORITY**
+- Breaks on `Yagba_Nasalharmony.csv` -- throws error. This is probably because the data is formatted incorrectly. This should be replaced with a dialog box that says "Data could not be parsed, check data format." **$\leftarrow$ PRIORITY**
 
 
 
