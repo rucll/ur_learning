@@ -1,7 +1,21 @@
 # To-do list
 
-## Features to add
+## Folder organization
 
+- Move GUI into top folder
+- `README` should be updated with a 'Get Started' section that includes:
+  - Clear instructions on how to get started
+  - Limitations of learner
+
+## Documentation
+
+### Installation instructions
+- Installing `pip`
+- Installing `graphviz`
+- Installing `graphviz` Python library
+  - Using `pip`
+
+## Features to add
 
 ### Dataset generator
 - Adding morphotactic restrictions 
