@@ -30,6 +30,8 @@
 - Should be able to save results
 
 
+## Vibecode a Javascript version to run on a website
+
 ## Bugs
 
 ### Dataset generator
