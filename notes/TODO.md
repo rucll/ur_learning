@@ -15,6 +15,7 @@
 - `README` should be updated with a 'Get Started' section that includes:
   - Clear instructions on how to get started
   - Limitations of learner
+  - Contact info for Adam to collect bugs/issues/requests etc. 
 
 ## Documentation
 
