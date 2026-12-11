@@ -1,6 +1,6 @@
 # To-do list
 
-## Folder organization for `main` branch
+## <text color="blue">!!!</text> Folder organization for `main` branch
 
 - .py file for dependency locations $\to$ `utility` folder
 - Move GUI into top folder
